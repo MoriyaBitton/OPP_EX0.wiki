@@ -5,7 +5,7 @@
         private String Info;
         private static int nodeId = 0;
 
-**function: **
+**function:**
 
 * public NodeData(int Key, int Tag, Collection<node_data> ni, String Info)
 * public NodeData(node_data nd) 
